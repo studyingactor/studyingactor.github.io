@@ -21,9 +21,11 @@ by Manuel Staab *(Journal of Economic Theory, 2024)*
 
 > I study the interaction of two forces in the formation of social groups: the preference for high quality peers and the desire for status among one's peers. I examine their equilibrium effects under different market structures and find that status concern reduces the potential for and benefit of sorting both for a social planner and a monopolist but the interaction between preference for quality and status can make the exclusion of some agents a second-best outcome. Even in settings with complementarities, price discrimination and screening can be necessary to facilitate sorting and increase welfare. Nevertheless, positional concerns can be beneficial for welfare if they provide sufficient incentive to engage more with one's group and thus increase positive spillovers. In those cases, welfare is higher if individuals have at least some degree of status concern, even if the welfare measure ignores such relative comparisons.
 
-(한국 사람들에게는 "닭의 머리, 용의 꼬리"같은 표현이 더 와닿을 텐데, Bob Frank의 유명한 책에서 큰 연못의 작은 물고기, 작은 연못의 큰 물고기로 표현한 걸 가져와 제목으로 썼다.) 사람들은 학교, 직장, 주거지, 클럽 같은 사회 집단을 고를 때 수준 높은 동료들과 어울리고 싶은 마음(집단의 질, Quality)과, 그 집단 안에서 상대적으로 높은 순위를 차지하고 싶은 마음(집단 내 지위, Status)이 상충한다. 내 지도교수였던 Robert Frank가 『Choosing the Right Pond』(1985)에서 제기한 이후, 지위 추구 혹은 상대적 위치에 대한 염려(Positional concern)가 경제적 선택에 미치는 영향은 꾸준히 연구되어 왔다. 이 논문은 Frank의 문제의식을 공급자(사회계획자, 독점기업, 경쟁 시장)의 시장설계 문제로 확장해, 지위 추구가 집단의 분리(Sorting)와 사회적 배제(Social exclusion)를 어떻게 바꾸는지 분석했다.
+(한국 사람들에게는 "닭의 머리, 용의 꼬리"같은 표현이 더 와닿을 텐데, Bob Frank의 유명한 책에서 큰 연못의 작은 물고기, 작은 연못의 큰 물고기로 표현한 걸 가져와 제목으로 썼다.) 
 
-논문의 핵심 결과 두 가지는: (1) 지위 추구는 집단 분리를 가로막는다. (2) 질과 지위의 상호작용이 사회적 배제를 낳는다.
+학교, 직장, 주거지, 클럽 같은 사회 집단을 고를 때는, 수준 높은 동료들과 어울리고 싶은 마음(집단의 질, Quality)과 그 집단 안에서 상대적으로 높은 순위를 차지하고 싶은 마음(집단 내 지위, Status)이 상충한다. 내 지도교수였던 Robert Frank가 『Choosing the Right Pond』(1985)에서 제기한 이후, 지위 추구 혹은 상대적 위치에 대한 염려(Positional concern)가 경제적 선택에 미치는 영향은 꾸준히 연구되어 왔다. 이 논문은 Frank의 문제의식을 공급자(사회계획자, 독점기업, 경쟁 시장)의 시장설계 문제로 확장해, 지위 추구가 집단의 분리(Sorting)와 사회적 배제(Social exclusion)를 어떻게 바꾸는지 분석했다.
+
+논문의 핵심 결과 두 가지는: (1) 지위 추구는 집단 분리를 가로막는다. (2) 질과 지위의 상호작용이 사회적 배제를 낳는다. 이다.
 이 두 가지의 결과의 직관을 확인하기 위해, 단순한 모형을 살펴보자. (논문에서는 무수히 많은 사람들이 연속적으로 있고, 참여 수준의 정도를 정하는 것도 의사결정이 포함되지만, 이 예시 모형에서는 이를 모두 배제했으니 더 자세한 건 논문을 봐야 함.)
 
 ### 단순 모형 설정
@@ -33,8 +35,8 @@ by Manuel Staab *(Journal of Economic Theory, 2024)*
 $$U(w, k) = (1 - \alpha) \cdot w q_k + \alpha \cdot w r_k(w) - p_k,$$
 
 여기서
-- $q_k$는 집단의 질로, 집단 하위 10\%의 유형으로 결정된다. (H유형만 모이면 $q=2$, L유형이 많이 섞이거나 L유형만 있으면 $q=1$)
-- $r_k(w) \in [0, 1]$은 집단 내 상대적 순위(백분위)다. 같은 유형끼리만 모이면 모두 중간 순위($r=0.5$)를 얻고, 1명이 자기보다 높은 유형의 집단에 끼어들면 꼴찌($r=0$), 낮은 유형의 집단으로 내려가면 1등($r=1$)이 된다. (1명의 이탈이 집단의 질을 바꾸지는 않는다고 가정.)
+- $q_k$는 집단의 질로, 집단 하위 10%의 유형으로 결정된다. (H유형만 모이면 $q=2$, L유형이 많이 섞이거나 L유형만 있으면 $q=1$)
+- $r_k(w) \in [0, 1]$은 집단 내 상대적 순위(백분위)다. 같은 유형끼리만 모이면 모두 중간 순위($r=0.5$)를 얻고, 1명이 자기보다 높은 유형의 집단에 끼어들면 꼴찌($r=0$), 낮은 유형의 집단으로 내려가면 1등($r=1$)이 된다.
 - $\alpha \in [0, 1]$은 지위 추구(positional concern)의 강도이다. $\alpha$가 클수록 상대적 순위($r_k(w)$)에 더 큰 가중치로 효용을 얻는다. 
 
 아무 집단에도 가입하지 않을 때의 효용은 $\underline{u} = 0$이다.
